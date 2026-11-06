@@ -11,25 +11,34 @@ import SwiftData
 @main
 struct SwiftUIWorkspaceApp: App {
     
-    let modelContainer: ModelContainer // SwiftData
+    private let toDoRepository: SwiftDataToDoRepository
     let persistenceController = PersistenceController.shared // CoreData
     
     // SwiftData
     init() {
         do {
-            modelContainer = try ModelContainer(for: ToDoItem.self)
+            let container = try ModelContainer(for: ToDoItem.self)
+            toDoRepository = SwiftDataToDoRepository(container: container)
         } catch {
-            fatalError("Could not initialize ModelContainer")
+            fatalError("Could not initialize ModelContainer: \(error)")
         }
     }
     
     var body: some Scene {
         WindowGroup {
-//            ToDoListView()
-//                .modelContainer(for: ToDoItem.self) // SwiftData
-//                .environment(\.managedObjectContext, persistenceController.container.viewContext) // CoreData
-//            FoodListView()
-            BioAuthView()
+            if ProcessInfo.processInfo.arguments.contains("--todo-demo") {
+                ToDoListView(repository: toDoRepository)
+            } else {
+                BioAuthView()
+            }
         }
     }
+}
+
+#Preview("SwiftData ToDo") {
+    let container = try! ModelContainer(
+        for: ToDoItem.self,
+        configurations: ModelConfiguration(isStoredInMemoryOnly: true)
+    )
+    ToDoListView(repository: SwiftDataToDoRepository(container: container))
 }

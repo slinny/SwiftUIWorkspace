@@ -1,38 +1,38 @@
-//
-//  ToDoDetail.swift
-//  SwiftUIWorkspace
-//
-//  Created by Siran Li on 12/21/24.
-//
-
 import SwiftUI
-import SwiftData
 
 struct ToDoDetail: View {
-    @Bindable var todoItem: ToDoItem
-    @Environment(\.modelContext) var modelContext
-    
+    @Environment(\.dismiss) private var dismiss
+    @State private var item: ToDoEntry
+    @State private var showSaveError = false
+    private let save: (ToDoEntry) throws -> Void
+
+    init(item: ToDoEntry, save: @escaping (ToDoEntry) throws -> Void) {
+        _item = State(initialValue: item)
+        self.save = save
+    }
+
     var body: some View {
         VStack(alignment: .leading) {
-            TextField("new item", text: $todoItem.text)
+            TextField("New item", text: $item.text)
                 .font(.title)
-                .frame(maxWidth: .infinity, alignment: .leading)
             Spacer()
         }
         .padding()
-        .frame(maxWidth: .infinity)
-        .toolbar {
-            ToolbarItem {
+        .toolbar(content: {
+            ToolbarItem(placement: .topBarTrailing) {
                 Button("Save") {
-                    Task {
-                        try modelContext.save()
+                    do {
+                        try save(item)
+                        dismiss()
+                    } catch {
+                        showSaveError = true
                     }
                 }
+                .disabled(item.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }
+        })
+        .alert("Couldn’t save item", isPresented: $showSaveError) {
+            Button("OK", role: .cancel) {}
         }
     }
-}
-
-#Preview {
-    ToDoDetail(todoItem: ToDoItem(id: UUID(), text: "Text"))
 }
