@@ -105,6 +105,7 @@
 		93F0C41C2C2DF259009907D0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 93F0C41B2C2DF259009907D0 /* Preview Assets.xcassets */; };
 		93F14DE02C41771C0006C692 /* DispatchQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F14DDF2C41771C0006C692 /* DispatchQueue.swift */; };
 		93F14DE22C4178360006C692 /* NSOperationQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F14DE12C4178360006C692 /* NSOperationQueue.swift */; };
+		F1A006110000000000000001 /* SimpleHTTPView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A006110000000000000002 /* SimpleHTTPView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -218,6 +219,7 @@
 		93F0C41B2C2DF259009907D0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		93F14DDF2C41771C0006C692 /* DispatchQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DispatchQueue.swift; sourceTree = "<group>"; };
 		93F14DE12C4178360006C692 /* NSOperationQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSOperationQueue.swift; sourceTree = "<group>"; };
+		F1A006110000000000000002 /* SimpleHTTPView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleHTTPView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -657,6 +659,7 @@
 				930547EA2D093211009388C1 /* PickName */,
 				9368E1242D07F133006B7AD0 /* PushNotification */,
 				9399EF812C49DD3F00408D40 /* PostAPI */,
+				F1A006110000000000000003 /* SimpleHTTP */,
 				933366E72C45CA3D00EAC4B8 /* CoreData */,
 				933366E42C45C89900EAC4B8 /* UserDefaults */,
 				93F14DDE2C4176F00006C692 /* AsynchorousTask */,
@@ -694,6 +697,14 @@
 				93F14DE12C4178360006C692 /* NSOperationQueue.swift */,
 			);
 			path = AsynchorousTask;
+			sourceTree = "<group>";
+		};
+		F1A006110000000000000003 /* SimpleHTTP */ = {
+			isa = PBXGroup;
+			children = (
+				F1A006110000000000000002 /* SimpleHTTPView.swift */,
+			);
+			path = SimpleHTTP;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -830,6 +841,7 @@
 				936B413D2D4BE36800C6F301 /* GraphQLUser.swift in Sources */,
 				932EE2272C4C1A50007B73B8 /* Common.swift in Sources */,
 				9399EF8B2C49E45500408D40 /* PostAPIManager.swift in Sources */,
+				F1A006110000000000000001 /* SimpleHTTPView.swift in Sources */,
 				936FDE3E2D30CB6A0061DB02 /* SearchView.swift in Sources */,
 				93C2E9D52C345AEE0054D23C /* WebHomeView.swift in Sources */,
 				93C5297D2D3D8E3E00653EF6 /* CoreDataManager.swift in Sources */,
