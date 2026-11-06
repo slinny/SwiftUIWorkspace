@@ -27,6 +27,10 @@
 		9339E6522D68D6B300617914 /* LoginResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6512D68D6B300617914 /* LoginResponse.swift */; };
 		9339E6542D68D70E00617914 /* LoginAPIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6532D68D70E00617914 /* LoginAPIManager.swift */; };
 		9339E6562D68D73300617914 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6552D68D73300617914 /* LoginViewModel.swift */; };
+		9339E6F42D68F75900617914 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6F32D68F75900617914 /* LocationManager.swift */; };
+		9339E6F62D68F78000617914 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6F52D68F78000617914 /* Store.swift */; };
+		9339E6F82D68F79B00617914 /* StoreFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6F72D68F79B00617914 /* StoreFinder.swift */; };
+		9339E6FA2D68F7DB00617914 /* LocationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9339E6F92D68F7DB00617914 /* LocationScreen.swift */; };
 		933D73FB2D09CC1F00F6B303 /* CGRectContainsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933D73FA2D09CC1F00F6B303 /* CGRectContainsView.swift */; };
 		9349B1682D4FE44B00A29F95 /* FoodListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9349B1672D4FE44B00A29F95 /* FoodListView.swift */; };
 		9349B16A2D4FE46800A29F95 /* FoodItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9349B1692D4FE46800A29F95 /* FoodItem.swift */; };
@@ -134,6 +138,10 @@
 		9339E6512D68D6B300617914 /* LoginResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginResponse.swift; sourceTree = "<group>"; };
 		9339E6532D68D70E00617914 /* LoginAPIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginAPIManager.swift; sourceTree = "<group>"; };
 		9339E6552D68D73300617914 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		9339E6F32D68F75900617914 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		9339E6F52D68F78000617914 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		9339E6F72D68F79B00617914 /* StoreFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreFinder.swift; sourceTree = "<group>"; };
+		9339E6F92D68F7DB00617914 /* LocationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationScreen.swift; sourceTree = "<group>"; };
 		933D73FA2D09CC1F00F6B303 /* CGRectContainsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CGRectContainsView.swift; sourceTree = "<group>"; };
 		9349B1672D4FE44B00A29F95 /* FoodListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodListView.swift; sourceTree = "<group>"; };
 		9349B1692D4FE46800A29F95 /* FoodItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodItem.swift; sourceTree = "<group>"; };
@@ -304,6 +312,17 @@
 				9339E6552D68D73300617914 /* LoginViewModel.swift */,
 			);
 			path = LoginNavigation;
+			sourceTree = "<group>";
+		};
+		9339E6F22D68F73E00617914 /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				9339E6F32D68F75900617914 /* LocationManager.swift */,
+				9339E6F52D68F78000617914 /* Store.swift */,
+				9339E6F72D68F79B00617914 /* StoreFinder.swift */,
+				9339E6F92D68F7DB00617914 /* LocationScreen.swift */,
+			);
+			path = Location;
 			sourceTree = "<group>";
 		};
 		933D73F92D09CBED00F6B303 /* MetaCGRectContains */ = {
@@ -622,6 +641,7 @@
 			children = (
 				93C014702D8CB155009A097D /* SplitView.swift */,
 				933521AB2D6E24B800E2E113 /* SideMenuScreen.swift */,
+				9339E6F22D68F73E00617914 /* Location */,
 				9339E64A2D68D4A100617914 /* LoginNavigation */,
 				93D69B292D513C490055A97F /* BioAuth */,
 				9349B1662D4FE41C00A29F95 /* FoodTracker */,
@@ -791,6 +811,7 @@
 				939363682C3D81B500FEAD28 /* NewsModel.swift in Sources */,
 				933366E92C45CA4B00EAC4B8 /* CoreData.swift in Sources */,
 				9399EF872C49E0D100408D40 /* PostsListView.swift in Sources */,
+				9339E6F82D68F79B00617914 /* StoreFinder.swift in Sources */,
 				936B41382D4B542300C6F301 /* NFCView.swift in Sources */,
 				937C67512C3C54250046A5F2 /* DubizzleData.swift in Sources */,
 				936B41482D4BEBD600C6F301 /* GraphQLResponses.swift in Sources */,
@@ -822,6 +843,7 @@
 				937C674D2C3C45070046A5F2 /* DubizzleHomeTabView.swift in Sources */,
 				93C529812D3D8EEF00653EF6 /* Model.xcdatamodeld in Sources */,
 				9311D4A72D0BF77C00FAF846 /* Scoreboard.swift in Sources */,
+				9339E6F42D68F75900617914 /* LocationManager.swift in Sources */,
 				93926F442C2F6C7300DB3D4E /* ItemTableView.swift in Sources */,
 				9393636A2C3D81C700FEAD28 /* NewsConstants.swift in Sources */,
 				936B414A2D4BEC2200C6F301 /* GraphQLItemsView.swift in Sources */,
@@ -844,6 +866,7 @@
 				9368E1262D07F15E006B7AD0 /* PushNotificationView.swift in Sources */,
 				93987CE02C480C5B005ECAB8 /* KeychainLoginView.swift in Sources */,
 				9399EF8D2C49E46300408D40 /* PostJsonParser.swift in Sources */,
+				9339E6FA2D68F7DB00617914 /* LocationScreen.swift in Sources */,
 				93EA68B92C34433E00D53BEE /* SelectListView.swift in Sources */,
 				9339E6522D68D6B300617914 /* LoginResponse.swift in Sources */,
 				9399EF8F2C4A0B2400408D40 /* PostModel.swift in Sources */,
@@ -860,6 +883,7 @@
 				936B414E2D4BF0C500C6F301 /* GraphQLAddItemView.swift in Sources */,
 				933521AC2D6E24B800E2E113 /* SideMenuScreen.swift in Sources */,
 				93E188802C34CA92001E4137 /* SegmentView.swift in Sources */,
+				9339E6F62D68F78000617914 /* Store.swift in Sources */,
 				936B41412D4BE61600C6F301 /* GraphQLUserListView.swift in Sources */,
 				93F14DE22C4178360006C692 /* NSOperationQueue.swift in Sources */,
 				93C014712D8CB155009A097D /* SplitView.swift in Sources */,
