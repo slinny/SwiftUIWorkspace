@@ -7,11 +7,13 @@
 
 import SwiftUI
 
+
 struct SearchResult: Identifiable {
     let id: UUID
     let title: String
     let description: String
 }
+
 
 class ServerConnection {
     func autocompleteForSearchText(_ searchText: String) async throws -> [SearchResult] {
@@ -45,12 +47,12 @@ struct SearchView: View {
                 .padding()
                 .frame(width: 300, height: 50, alignment: .leading)
                 .border(Color.black)
-                .onChange(of: searchText, { oldValue, newValue in
+                .onChange(of: searchText) { oldValue, newValue in
                     searchDebounceTimer?.invalidate()
-                    searchDebounceTimer = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: false) { _ in
+                    searchDebounceTimer = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: false, block: { _ in
                         Task {
                             do {
-                                let results = try await serverConnection.autocompleteForSearchText(newValue)
+                                let results = try await serverConnection.autocompleteForSearchText(searchText)
                                 await MainActor.run {
                                     self.resultContents = results
                                 }
@@ -58,11 +60,29 @@ struct SearchView: View {
                                 print("Error: \(error)")
                             }
                         }
-                    }
-                })
+                    })
+                }
+//                .onChange(of: searchText, { oldValue, newValue in
+//                    searchDebounceTimer?.invalidate()
+//                    searchDebounceTimer = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: false) { _ in
+//                        Task {
+//                            do {
+//                                let results = try await serverConnection.autocompleteForSearchText(newValue)
+//                                await MainActor.run {
+//                                    self.resultContents = results
+//                                }
+//                            } catch {
+//                                print("Error: \(error)")
+//                            }
+//                        }
+//                    }
+//                })
             
-            List(resultContents) { result in
-                Text(result.title)
+            List {
+                ForEach(resultContents) {
+                    result in
+                    Text(result.title)
+                }
             }
             .listStyle(.plain)
             
