@@ -28,16 +28,11 @@ struct LoginScreen: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .padding()
-
+            }
+            .navigationDestination(isPresented: $viewModel.isAuthenticated) {
                 if let loginUser = viewModel.loginUser {
-                    NavigationLink(
-                        destination: LoginHomeScreen(user: loginUser),
-                        isActive: $viewModel.isAuthenticated
-                    ) {
-                        EmptyView()
-                    }
+                    LoginHomeScreen(user: loginUser)
                 }
-                
             }
             .alert("Login Failed", isPresented: $viewModel.showAlert, actions: {}) {
                 Text(viewModel.errorMessage)
