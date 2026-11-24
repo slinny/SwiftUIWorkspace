@@ -30,6 +30,10 @@ struct SwiftUIWorkspaceApp: App {
                 ToDoListView(repository: toDoRepository)
             } else {
                 BioAuthView()
+                    .task {
+                        await viewModel.load()
+                        print(viewModel.state)
+                    }
             }
         }
     }
