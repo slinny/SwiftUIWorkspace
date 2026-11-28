@@ -26,14 +26,14 @@ struct SwiftUIWorkspaceApp: App {
     
     var body: some Scene {
         WindowGroup {
-            if ProcessInfo.processInfo.arguments.contains("--todo-demo") {
+            if ProcessInfo.processInfo.arguments.contains("--verily-prep-demo") {
+                VerilyPrepIndexView()
+            } else if ProcessInfo.processInfo.arguments.contains("--telemetry-demo") {
+                TelemetryPracticeView()
+            } else if ProcessInfo.processInfo.arguments.contains("--todo-demo") {
                 ToDoListView(repository: toDoRepository)
             } else {
                 BioAuthView()
-                    .task {
-                        await viewModel.load()
-                        print(viewModel.state)
-                    }
             }
         }
     }
