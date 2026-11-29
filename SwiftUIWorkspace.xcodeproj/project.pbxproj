@@ -7,6 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1901C73DBB21891970AE2619 /* 01_KSortedListsExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB13BB5093E746FEC8240ABD /* 01_KSortedListsExercise.swift */; };
+		B9D36EB1AA5AEAECEDDABFA3 /* 02_GrepWithContextExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDC45B584E532B0BED5A51AC /* 02_GrepWithContextExercise.swift */; };
+		30D7619F42F92EA1A7EC77E1 /* 03_SimplifyExpressionExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21D6E5BC3552097A5B1BC602 /* 03_SimplifyExpressionExercise.swift */; };
+		02E0A501B82154971C07C1ED /* 04_RelatedIDsExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6EA1A75AD182E6751DD09F4 /* 04_RelatedIDsExercise.swift */; };
+		B0D6A0DFAD29C62D2F3C1B42 /* 05_FunWithDoublesExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF41CDC86F0F7F0912EDF5A /* 05_FunWithDoublesExercise.swift */; };
+		B1BF2863ABF83F1A969D545E /* 06_MapReduceFileSumExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA2D3FC8A008BA271B58EC7 /* 06_MapReduceFileSumExercise.swift */; };
+		29F1CCB7C06103F30E17D13E /* 07_ImplementHeapExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECECE44A74EC8DA442F457DB /* 07_ImplementHeapExercise.swift */; };
+		E628FB0220B1697B37D43123 /* 08_WarmupsExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5353D102C6140106B878419 /* 08_WarmupsExercise.swift */; };
+		EEF189AF770E2ECA7641F004 /* 01_DispatchQueueExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181315320F2DB80DB87BC559 /* 01_DispatchQueueExercise.swift */; };
+		9848D78B6643DDA9B5E38715 /* 02_BarrierAndLocksExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF2D00A3EBEB977069B4ABA5 /* 02_BarrierAndLocksExercise.swift */; };
+		E9E0D71E00836458AFC0E2C3 /* TrieSearchExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66CDA2EDF69E97E31093522F /* TrieSearchExercise.swift */; };
 		7C6F34E0B4D816E0D78F1F10 /* VerilyPrep3IndexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29519B2D4EB952A655A37519 /* VerilyPrep3IndexView.swift */; };
 		FD93957E7985D117CB1C61EB /* 01_KSortedLists.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB858A08CE8D121CA5609DAE /* 01_KSortedLists.swift */; };
 		BF7F285D756394FA594520C1 /* 02_GrepWithContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82FE2AC98E82EC8F45925D4D /* 02_GrepWithContext.swift */; };
@@ -164,6 +175,20 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		C0AC950479A08D0B312579AE /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		FB13BB5093E746FEC8240ABD /* 01_KSortedListsExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 01_KSortedListsExercise.swift; sourceTree = "<group>"; };
+		DDC45B584E532B0BED5A51AC /* 02_GrepWithContextExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 02_GrepWithContextExercise.swift; sourceTree = "<group>"; };
+		21D6E5BC3552097A5B1BC602 /* 03_SimplifyExpressionExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 03_SimplifyExpressionExercise.swift; sourceTree = "<group>"; };
+		D6EA1A75AD182E6751DD09F4 /* 04_RelatedIDsExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 04_RelatedIDsExercise.swift; sourceTree = "<group>"; };
+		ADF41CDC86F0F7F0912EDF5A /* 05_FunWithDoublesExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 05_FunWithDoublesExercise.swift; sourceTree = "<group>"; };
+		CEA2D3FC8A008BA271B58EC7 /* 06_MapReduceFileSumExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 06_MapReduceFileSumExercise.swift; sourceTree = "<group>"; };
+		ECECE44A74EC8DA442F457DB /* 07_ImplementHeapExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 07_ImplementHeapExercise.swift; sourceTree = "<group>"; };
+		C5353D102C6140106B878419 /* 08_WarmupsExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 08_WarmupsExercise.swift; sourceTree = "<group>"; };
+		CEEB379498E58A8A72E2101D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		181315320F2DB80DB87BC559 /* 01_DispatchQueueExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 01_DispatchQueueExercise.swift; sourceTree = "<group>"; };
+		AF2D00A3EBEB977069B4ABA5 /* 02_BarrierAndLocksExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 02_BarrierAndLocksExercise.swift; sourceTree = "<group>"; };
+		488554FD224011D0FD343B62 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		66CDA2EDF69E97E31093522F /* TrieSearchExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrieSearchExercise.swift; sourceTree = "<group>"; };
 		A9481CA3CA4831A31BC6A1D5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		29519B2D4EB952A655A37519 /* VerilyPrep3IndexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyPrep3IndexView.swift; sourceTree = "<group>"; };
 		FB858A08CE8D121CA5609DAE /* 01_KSortedLists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = 01_KSortedLists.swift; sourceTree = "<group>"; };
@@ -878,6 +903,7 @@
 				BB5EB34D65FC9291A55595E2 /* 08_Warmups.swift */,
 				404AA38D3158F2667BC4E2B6 /* 09_AlgorithmsDemoView.swift */,
 				1939FF10F457939209E3C543 /* README.md */,
+				4B44711734315AC5799C7BF6 /* Exercises */,
 			);
 			name = 01-Algorithms;
 			path = 01-Algorithms;
@@ -890,6 +916,7 @@
 				909719F4B3949596862B675A /* 02_BarrierAndLocks.swift */,
 				00A1A62BA5D9838F56A6F4F3 /* 03_ConcurrencyDemoView.swift */,
 				E69D130C7239E6675D8536AA /* 03_SpokenAnswers.md */,
+				E960538736EEB69578D6B468 /* Exercises */,
 			);
 			name = 02-GCDAndConcurrency;
 			path = 02-GCDAndConcurrency;
@@ -946,6 +973,7 @@
 			isa = PBXGroup;
 			children = (
 				A63FBD6AA703009A6BD4BD57 /* TrieSearchPractice.swift */,
+				95A0DE1CF32BCF3F32CF5504 /* Exercises */,
 			);
 			name = 07-TrieSearch;
 			path = 07-TrieSearch;
@@ -980,6 +1008,41 @@
 				4E1BDD267A00E4A48E1C5A57 /* MedicationScheduleCalculatorTests.swift */,
 			);
 			path = VerilyPrepTests;
+			sourceTree = "<group>";
+		};
+		4B44711734315AC5799C7BF6 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				C0AC950479A08D0B312579AE /* README.md */,
+				FB13BB5093E746FEC8240ABD /* 01_KSortedListsExercise.swift */,
+				DDC45B584E532B0BED5A51AC /* 02_GrepWithContextExercise.swift */,
+				21D6E5BC3552097A5B1BC602 /* 03_SimplifyExpressionExercise.swift */,
+				D6EA1A75AD182E6751DD09F4 /* 04_RelatedIDsExercise.swift */,
+				ADF41CDC86F0F7F0912EDF5A /* 05_FunWithDoublesExercise.swift */,
+				CEA2D3FC8A008BA271B58EC7 /* 06_MapReduceFileSumExercise.swift */,
+				ECECE44A74EC8DA442F457DB /* 07_ImplementHeapExercise.swift */,
+				C5353D102C6140106B878419 /* 08_WarmupsExercise.swift */,
+			);
+			path = Exercises;
+			sourceTree = "<group>";
+		};
+		E960538736EEB69578D6B468 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				CEEB379498E58A8A72E2101D /* README.md */,
+				181315320F2DB80DB87BC559 /* 01_DispatchQueueExercise.swift */,
+				AF2D00A3EBEB977069B4ABA5 /* 02_BarrierAndLocksExercise.swift */,
+			);
+			path = Exercises;
+			sourceTree = "<group>";
+		};
+		95A0DE1CF32BCF3F32CF5504 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				488554FD224011D0FD343B62 /* README.md */,
+				66CDA2EDF69E97E31093522F /* TrieSearchExercise.swift */,
+			);
+			path = Exercises;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -1231,6 +1294,17 @@
 				A2AF32E65ED0E9B49CE86875 /* 02_SyncDemoView.swift in Sources */,
 				38D94F514CDCEA9EEEBAA9D5 /* KeychainStore.swift in Sources */,
 				BBE98E5233858DC6BC419CCF /* TrieSearchPractice.swift in Sources */,
+				1901C73DBB21891970AE2619 /* 01_KSortedListsExercise.swift in Sources */,
+				B9D36EB1AA5AEAECEDDABFA3 /* 02_GrepWithContextExercise.swift in Sources */,
+				30D7619F42F92EA1A7EC77E1 /* 03_SimplifyExpressionExercise.swift in Sources */,
+				02E0A501B82154971C07C1ED /* 04_RelatedIDsExercise.swift in Sources */,
+				B0D6A0DFAD29C62D2F3C1B42 /* 05_FunWithDoublesExercise.swift in Sources */,
+				B1BF2863ABF83F1A969D545E /* 06_MapReduceFileSumExercise.swift in Sources */,
+				29F1CCB7C06103F30E17D13E /* 07_ImplementHeapExercise.swift in Sources */,
+				E628FB0220B1697B37D43123 /* 08_WarmupsExercise.swift in Sources */,
+				EEF189AF770E2ECA7641F004 /* 01_DispatchQueueExercise.swift in Sources */,
+				9848D78B6643DDA9B5E38715 /* 02_BarrierAndLocksExercise.swift in Sources */,
+				E9E0D71E00836458AFC0E2C3 /* TrieSearchExercise.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
