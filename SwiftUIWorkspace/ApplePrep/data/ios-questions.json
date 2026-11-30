@@ -1,0 +1,931 @@
+{
+  "meta": {
+    "set": "ApplePrep",
+    "scope": "iOS / Swift engineering loops",
+    "collected": "2026-11-29",
+    "tiers": {
+      "direct_report": "A candidate described this round or question in their own words.",
+      "snippet_only": "Text surfaced only through a search excerpt; the source page itself was not fetched.",
+      "secondary": "A guide or aggregator reports it, citing candidate reports.",
+      "non_attributed": "Common iOS interview topic with no Apple-specific attribution. Useful to drill, not evidence."
+    },
+    "count": 61
+  },
+  "questions": [
+    {
+      "id": "direct-01",
+      "question": "Find and fix the data race in this app.",
+      "category": "concurrency",
+      "level": "senior",
+      "round": "technical",
+      "year": 2023,
+      "tier": "direct_report",
+      "source": {
+        "name": "Blind",
+        "url": "https://www.teamblind.com/post/software-engineer-ios-interview-at-apple-w7cxywac",
+        "date": "2025-06-26"
+      },
+      "note": "Wallet team, NYC, fall 2023 senior loop. Reporter says every technical round was this or the next two entries. No LeetCode in screen or onsite."
+    },
+    {
+      "id": "direct-02",
+      "question": "Find and fix the deadlock in this app.",
+      "category": "concurrency",
+      "level": "senior",
+      "round": "technical",
+      "year": 2023,
+      "tier": "direct_report",
+      "source": {
+        "name": "Blind",
+        "url": "https://www.teamblind.com/post/software-engineer-ios-interview-at-apple-w7cxywac",
+        "date": "2025-06-26"
+      },
+      "note": "Same report. Described as 'mostly data race or dead lock'."
+    },
+    {
+      "id": "direct-03",
+      "question": "Extend the behavior of this existing app.",
+      "category": "practical",
+      "level": "senior",
+      "round": "technical",
+      "year": 2023,
+      "tier": "direct_report",
+      "source": {
+        "name": "Blind",
+        "url": "https://www.teamblind.com/post/software-engineer-ios-interview-at-apple-w7cxywac",
+        "date": "2025-06-26"
+      },
+      "note": "Same report. Work inside an unfamiliar codebase rather than a blank editor."
+    },
+    {
+      "id": "direct-04",
+      "question": "Three short behavioral interviews, roughly 30 minutes each, inside a five-round onsite.",
+      "category": "process",
+      "level": "senior",
+      "round": "behavioral",
+      "year": 2023,
+      "tier": "direct_report",
+      "source": {
+        "name": "Blind",
+        "url": "https://www.teamblind.com/post/software-engineer-ios-interview-at-apple-w7cxywac",
+        "date": "2025-06-26"
+      },
+      "note": "Behavioral is split across separate calls, not one combined round."
+    },
+    {
+      "id": "direct-05",
+      "question": "A five-round onsite with two CoderPad links, in an iOS loop where the recruiter gave no round breakdown.",
+      "category": "process",
+      "level": "mid",
+      "round": "onsite",
+      "year": 2023,
+      "tier": "direct_report",
+      "source": {
+        "name": "Blind",
+        "url": "https://www.teamblind.com/post/apple-ios-swe-interview-mocdqxnj",
+        "date": "2023-10-11"
+      },
+      "note": "Contrast with the Wallet report: formats differ by team. Ask the recruiter which applies."
+    },
+    {
+      "id": "direct-06",
+      "question": "How would you handle race conditions when dealing with threads in an iOS application?",
+      "category": "concurrency",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "direct_report",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/Apple-IOS-Engineer-Interview-Questions-EI_IE1138.0,5_KO6,18.htm",
+        "date": "2026-07-31"
+      },
+      "note": "Candidate reported a 30-min HM call, 45-min technical screen, then a five-round virtual onsite: coding, iOS domain, mobile app system design, behavioral."
+    },
+    {
+      "id": "direct-07",
+      "question": "Tell me about your experience.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "screen",
+      "year": 2026,
+      "tier": "direct_report",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/Apple-IOS-Engineer-Interview-Questions-EI_IE1138.0,5_KO6,18.htm",
+        "date": "2026-08-05"
+      },
+      "note": "Opening five minutes, then an algorithm in CoderPad. Candidate says explaining beat finishing."
+    },
+    {
+      "id": "direct-08",
+      "question": "A twist on a LeetCode problem.",
+      "category": "coding",
+      "level": "mid",
+      "round": "screen",
+      "year": 2026,
+      "tier": "direct_report",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/Apple-IOS-Engineer-Interview-Questions-EI_IE1138.0,5_KO6,18.htm",
+        "date": "2026-05-21"
+      },
+      "note": "Logged for round shape only. Out of scope for this set's iOS-programming drills."
+    },
+    {
+      "id": "direct-09",
+      "question": "One of the key questions was about optimizing performance in an iOS application.",
+      "category": "performance",
+      "level": "mid",
+      "round": "technical",
+      "year": 2024,
+      "tier": "direct_report",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/One-of-the-key-questions-they-asked-was-about-optimizing-performance-in-an-iOS-application-QTN_7499627.htm",
+        "date": "2024-08-15"
+      },
+      "note": "Software Engineer (iOS Developer) title. Answer thread leans on Instruments and memory."
+    },
+    {
+      "id": "direct-10",
+      "question": "If you have a program that runs slow, how will you improve it to run faster?",
+      "category": "performance",
+      "level": "mid",
+      "round": "technical",
+      "year": 2012,
+      "tier": "direct_report",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/If-you-have-a-program-that-runs-slow-how-will-you-improve-it-to-run-faster-QTN_191834.htm",
+        "date": "2012-04-10"
+      },
+      "note": "Legacy (2012). Kept only because the answer thread distinguishes CPU-bound from I/O-bound, which is still the right opening."
+    },
+    {
+      "id": "direct-11",
+      "question": "If the app makes 10 API calls at launch and they are slow but the data rarely changes, how do you reduce the time taken?",
+      "category": "performance",
+      "level": "lead",
+      "round": "technical",
+      "year": 2024,
+      "tier": "snippet_only",
+      "source": {
+        "name": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/lead-ios-developer-interview-questions-SRCH_KO0,18.htm",
+        "date": "unknown"
+      },
+      "note": "Snippet came from a generic 'Lead iOS Developer' page, not an Apple-tagged one. Treated as a format hint, not Apple attribution."
+    },
+    {
+      "id": "secondary-01",
+      "question": "Explain the difference between strong, weak, and unowned references in Swift. How do retain cycles happen?",
+      "category": "memory",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Guide cites Blind and Taro reports. Follow-up it predicts: when would you deliberately keep a strong self in a closure?"
+    },
+    {
+      "id": "secondary-02",
+      "question": "How do async/await and actors change the way you write concurrent iOS code?",
+      "category": "concurrency",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Follow-up it predicts: an actor method awaits halfway through — what can go wrong? That is reentrancy."
+    },
+    {
+      "id": "secondary-03",
+      "question": "What is the difference between a view's frame and its bounds?",
+      "category": "uikit",
+      "level": "entry",
+      "round": "screen",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Predicted follow-up: why should you not read frame after a rotation transform?"
+    },
+    {
+      "id": "secondary-04",
+      "question": "A list stutters when scrolling. How would you find and fix the problem?",
+      "category": "performance",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Grades whether you measure before optimizing. Instruments first, then image decode/layout costs."
+    },
+    {
+      "id": "secondary-05",
+      "question": "Design a Swift API that other teams will use to fetch and display a user's data.",
+      "category": "architecture",
+      "level": "senior",
+      "round": "system design",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Derived from the Apple Games posting asking for public API design. Client-side design, not distributed systems."
+    },
+    {
+      "id": "secondary-06",
+      "question": "Why this iOS team at Apple, and what would you want to build here?",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Apple hires for a team, not a pool, so a generic 'design culture' answer misses."
+    },
+    {
+      "id": "secondary-07",
+      "question": "Tell me about a time you had to debug a complex issue affecting users in production.",
+      "category": "behavioral",
+      "level": "senior",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Debugging stories double as technical evidence; several reported rounds are debugging rounds."
+    },
+    {
+      "id": "secondary-08",
+      "question": "Walk me through a time you collaborated with designers on a complex UI feature.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "They want a trade-off you negotiated, not 'I built what was in Figma'."
+    },
+    {
+      "id": "secondary-09",
+      "question": "Add a feature to this existing app without breaking what is there.",
+      "category": "practical",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Same format as direct-03, reported independently by a different guide."
+    },
+    {
+      "id": "secondary-10",
+      "question": "A 2025 recruiter said the first technical round would be a real-world problem in Xcode, not LeetCode.",
+      "category": "process",
+      "level": "mid",
+      "round": "screen",
+      "year": 2025,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Also matches the 2023 Blind report (direct-01..03) from a different team."
+    },
+    {
+      "id": "secondary-11",
+      "question": "Tell me about yourself.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "manager screen",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Prepfully describes three stages: HM video call, technical phone screen, ~6-hour onsite."
+    },
+    {
+      "id": "secondary-12",
+      "question": "Walk me through a project that shows your iOS development experience.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "manager screen",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Pair with an App Store link and a precise account of what you owned."
+    },
+    {
+      "id": "secondary-13",
+      "question": "How do you approach debugging and troubleshooting issues in your iOS applications?",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "manager screen",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Prepfully's manager-screen list."
+    },
+    {
+      "id": "secondary-14",
+      "question": "Write a binary tree DFS function in Swift.",
+      "category": "coding",
+      "level": "mid",
+      "round": "algorithm",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Logged as evidence that a classic algorithm round can still appear. Not drilled in this set."
+    },
+    {
+      "id": "secondary-15",
+      "question": "What is the difference between a stack and a queue?",
+      "category": "coding",
+      "level": "entry",
+      "round": "algorithm",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Verbal follow-up inside the algorithm round."
+    },
+    {
+      "id": "secondary-16",
+      "question": "Given an array of integers, find two numbers that add up to a target.",
+      "category": "coding",
+      "level": "entry",
+      "round": "algorithm",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Not drilled here; the set targets iOS programming instead."
+    },
+    {
+      "id": "secondary-17",
+      "question": "Have you worked with cloud platforms such as AWS or Firebase for backend integration?",
+      "category": "networking",
+      "level": "mid",
+      "round": "manager screen",
+      "year": 2023,
+      "tier": "secondary",
+      "source": {
+        "name": "Prepfully guide",
+        "url": "https://prepfully.com/interview-guides/apple-ios-engineer",
+        "date": "2023-09-25"
+      },
+      "note": "Scope check: are you a client engineer who can integrate, or do you need backend depth?"
+    },
+    {
+      "id": "secondary-18",
+      "question": "Describe the view controller lifecycle and where you load remote data.",
+      "category": "uikit",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Generic iOS interview guidance, not Apple-attributed."
+    },
+    {
+      "id": "secondary-19",
+      "question": "Explain SwiftUI state ownership: @State, @Binding, @StateObject, @ObservedObject, @Environment.",
+      "category": "swiftui",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "The failure mode they probe is creating an object inside body, which resets on every render."
+    },
+    {
+      "id": "secondary-20",
+      "question": "Why does a SwiftUI view redraw more often than expected, and how does identity affect that?",
+      "category": "swiftui",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Unstable identifiers destroy row state and cause full-list re-renders."
+    },
+    {
+      "id": "secondary-21",
+      "question": "How would you design an offline-first feed or chat with sync and conflict resolution?",
+      "category": "architecture",
+      "level": "senior",
+      "round": "system design",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Mobile design rounds stay on-device: cache, queue, replay, idempotency."
+    },
+    {
+      "id": "secondary-22",
+      "question": "How do you profile an app with Instruments for time, memory, and allocations?",
+      "category": "performance",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Cohesyve guide",
+        "url": "https://www.cohesyve.com/prepare/ios-developer",
+        "date": "2026-11-17"
+      },
+      "note": "Generic senior-iOS guidance; consistent with the Apple postings' Instruments requirement."
+    },
+    {
+      "id": "secondary-23",
+      "question": "How do you choose between Core Data and SwiftData, and how do you migrate a schema?",
+      "category": "persistence",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Cohesyve guide",
+        "url": "https://www.cohesyve.com/prepare/ios-developer",
+        "date": "2026-11-17"
+      },
+      "note": "Not drilled in this set; belongs to the persistence round if your team has one."
+    },
+    {
+      "id": "secondary-24",
+      "question": "How do you read and symbolicate a crash log?",
+      "category": "debugging",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Cohesyve guide",
+        "url": "https://www.cohesyve.com/prepare/ios-developer",
+        "date": "2026-11-17"
+      },
+      "note": "Release discipline: phased release, TestFlight, rolling back a bad build."
+    },
+    {
+      "id": "secondary-25",
+      "question": "What is the difference between GCD and Swift structured concurrency, and when would you still use GCD?",
+      "category": "concurrency",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Legacy callback APIs, barriers, and fine-grained QoS still justify GCD."
+    },
+    {
+      "id": "secondary-26",
+      "question": "What does @MainActor guarantee, and where do UI updates actually have to happen?",
+      "category": "concurrency",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Salari checklist",
+        "url": "https://salari.dev/guides/ios/ios-interview-checklist",
+        "date": "2026-10-22"
+      },
+      "note": "Written by an interviewer; frames the five iOS coding round formats."
+    },
+    {
+      "id": "secondary-27",
+      "question": "What is Sendable, and why does the compiler complain about captured values in tasks?",
+      "category": "concurrency",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Salari checklist",
+        "url": "https://salari.dev/guides/ios/ios-interview-checklist",
+        "date": "2026-10-22"
+      },
+      "note": "Swift 6 strict concurrency is the current framing; know whether your team has opted in."
+    },
+    {
+      "id": "secondary-28",
+      "question": "How does task cancellation propagate, and what happens if you ignore it?",
+      "category": "concurrency",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Salari checklist",
+        "url": "https://salari.dev/guides/ios/ios-interview-checklist",
+        "date": "2026-10-22"
+      },
+      "note": "Cooperative cancellation: nothing stops unless you check."
+    },
+    {
+      "id": "secondary-29",
+      "question": "Build a screen from scratch in about 30 minutes.",
+      "category": "practical",
+      "level": "mid",
+      "round": "practical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Jacob Bartlett, iOS coding interview",
+        "url": "https://blog.jacobstechtavern.com/p/ios-coding-interview",
+        "date": "2026-03-31"
+      },
+      "note": "Reported across ~30 technical rounds at multiple companies; five formats: screen build, component design, LeetCode-lite, fundamentals, API design."
+    },
+    {
+      "id": "secondary-30",
+      "question": "Build a reusable UI component and explain the edge cases.",
+      "category": "practical",
+      "level": "mid",
+      "round": "practical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Jacob Bartlett, iOS coding interview",
+        "url": "https://blog.jacobstechtavern.com/p/ios-coding-interview",
+        "date": "2026-03-31"
+      },
+      "note": "Component design is graded on requirements and edge cases, not just the happy path."
+    },
+    {
+      "id": "secondary-31",
+      "question": "Review this code and refactor it.",
+      "category": "practical",
+      "level": "senior",
+      "round": "practical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Salari checklist",
+        "url": "https://salari.dev/guides/ios/ios-interview-checklist",
+        "date": "2026-10-22"
+      },
+      "note": "One of the five formats an 'iOS coding exercise' can mean."
+    },
+    {
+      "id": "secondary-32",
+      "question": "Debug a running app with Xcode rather than by reading the code.",
+      "category": "practical",
+      "level": "senior",
+      "round": "practical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Salari checklist",
+        "url": "https://salari.dev/guides/ios/ios-interview-checklist",
+        "date": "2026-10-22"
+      },
+      "note": "Ask the recruiter: blank project or starter code? Xcode or browser?"
+    },
+    {
+      "id": "secondary-33",
+      "question": "Explain the difference between UITableView cell reuse and SwiftUI list identity.",
+      "category": "uikit",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Same underlying problem: what state belongs to the row versus the view."
+    },
+    {
+      "id": "secondary-34",
+      "question": "How would you make this view model testable?",
+      "category": "architecture",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "TechScreen guide",
+        "url": "https://techscreen.app/articles/ios-developer-interview-guide-2026",
+        "date": "2026-08-21"
+      },
+      "note": "Protocol at the boundary, inject the dependency, test without a network."
+    },
+    {
+      "id": "secondary-35",
+      "question": "How would you design a Swift API for other teams, including caching, cancellation, and evolution?",
+      "category": "architecture",
+      "level": "senior",
+      "round": "system design",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Orava guide",
+        "url": "https://www.getorava.com/interview-guides/ios-developer-apple",
+        "date": "2026-10-12"
+      },
+      "note": "Overlaps secondary-05; kept because the follow-up is the useful part."
+    },
+    {
+      "id": "secondary-36",
+      "question": "What privacy constraints change an Apple design?",
+      "category": "architecture",
+      "level": "senior",
+      "round": "system design",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "SpaceComplexity guide",
+        "url": "https://spacecomplexity.ai/blog/apple-mobile-engineer-interview",
+        "date": "2026-05-25"
+      },
+      "note": "On-device processing, data minimization, encryption at rest. Guides say skipping this fails the Apple bar."
+    },
+    {
+      "id": "secondary-37",
+      "question": "Why do you want to work at Apple?",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "SpaceComplexity guide",
+        "url": "https://spacecomplexity.ai/blog/apple-mobile-engineer-interview",
+        "date": "2026-05-25"
+      },
+      "note": "Guides claim a weak answer ends the loop early. Unverifiable, but cheap to prepare."
+    },
+    {
+      "id": "secondary-38",
+      "question": "Tell me about a time you received pushback from a designer or PM and how you handled it.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Glassdoor summary",
+        "url": "https://www.glassdoor.com/Interview/Apple-IOS-Engineer-Interview-Questions-EI_IE1138.0,5_KO6,18.htm",
+        "date": "2026-07-31"
+      },
+      "note": "From a candidate's account of the behavioral round, not a verbatim question."
+    },
+    {
+      "id": "secondary-39",
+      "question": "Tell me about a past project that failed.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2026,
+      "tier": "secondary",
+      "source": {
+        "name": "Glassdoor summary",
+        "url": "https://www.glassdoor.com/Interview/Apple-IOS-Engineer-Interview-Questions-EI_IE1138.0,5_KO6,18.htm",
+        "date": "2026-07-31"
+      },
+      "note": "Same behavioral account."
+    },
+    {
+      "id": "secondary-40",
+      "question": "What is your greatest area for improvement, and what have you done about it?",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2025,
+      "tier": "secondary",
+      "source": {
+        "name": "DEV Community analysis",
+        "url": "https://dev.to/alex_bell_f2b96166c2d62f5/ios-developer-interviews-at-apple-score-13-points-lower-than-qa-engineer-interviews-5enp",
+        "date": "2026-08-07"
+      },
+      "note": "Claims 14 appearances in a transcribed-interview dataset. Vendor data, unverified; treat the question as plausible, not proven."
+    },
+    {
+      "id": "secondary-41",
+      "question": "Tell me about a time you had to adjust a testing strategy because requirements changed.",
+      "category": "behavioral",
+      "level": "mid",
+      "round": "behavioral",
+      "year": 2025,
+      "tier": "secondary",
+      "source": {
+        "name": "DEV Community analysis",
+        "url": "https://dev.to/alex_bell_f2b96166c2d62f5/ios-developer-interviews-at-apple-score-13-points-lower-than-qa-engineer-interviews-5enp",
+        "date": "2026-08-07"
+      },
+      "note": "Same vendor dataset. Second-most-repeated behavioral question claimed."
+    },
+    {
+      "id": "non-01",
+      "question": "What is the difference between a struct and a class, and when do you choose each?",
+      "category": "swift-language",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/onthecodepath/iOS-Interview-Questions",
+        "date": "unknown"
+      },
+      "note": "No Apple attribution. Included because it is asked everywhere and costs little to rehearse."
+    },
+    {
+      "id": "non-02",
+      "question": "What does @escaping mean, and when does a closure need it?",
+      "category": "swift-language",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/onthecodepath/iOS-Interview-Questions",
+        "date": "unknown"
+      },
+      "note": "Usually the lead-in to a retain-cycle follow-up."
+    },
+    {
+      "id": "non-03",
+      "question": "What is protocol-oriented programming, and how does it differ from inheritance?",
+      "category": "swift-language",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/onthecodepath/iOS-Interview-Questions",
+        "date": "unknown"
+      },
+      "note": "Pair with a concrete example of protocol composition plus generics."
+    },
+    {
+      "id": "non-04",
+      "question": "Explain ARC and what a retain cycle looks like in a closure and in a delegate.",
+      "category": "memory",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/HenestrosaDev/ios-interview-questions",
+        "date": "unknown"
+      },
+      "note": "High overlap with secondary-01; drilled in 02-MemoryARC."
+    },
+    {
+      "id": "non-05",
+      "question": "What is the difference between GCD and OperationQueue?",
+      "category": "concurrency",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/HenestrosaDev/ios-interview-questions",
+        "date": "unknown"
+      },
+      "note": "Dependencies, cancellation, and KVO come with OperationQueue."
+    },
+    {
+      "id": "non-06",
+      "question": "How do you handle a 401 while several requests are in flight?",
+      "category": "networking",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/raitechlabs/ios-interview-questions",
+        "date": "unknown"
+      },
+      "note": "The interesting part is single-flight refresh plus replaying the queued requests."
+    },
+    {
+      "id": "non-07",
+      "question": "How do you test asynchronous code with XCTest?",
+      "category": "testing",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/raitechlabs/ios-interview-questions",
+        "date": "unknown"
+      },
+      "note": "Async test methods, expectations with wait(for:timeout:), and the Swift Testing alternative."
+    },
+    {
+      "id": "non-08",
+      "question": "What makes a test flaky, and how do you fix one?",
+      "category": "testing",
+      "level": "mid",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/raitechlabs/ios-interview-questions",
+        "date": "unknown"
+      },
+      "note": "Shared mutable state, ordering, real time, and network are the usual causes."
+    },
+    {
+      "id": "non-09",
+      "question": "How do you apply a coordination pattern (MVVM, MVC, MVVM-C) to a screen with navigation?",
+      "category": "architecture",
+      "level": "senior",
+      "round": "technical",
+      "year": 2026,
+      "tier": "non_attributed",
+      "source": {
+        "name": "iOS question banks",
+        "url": "https://github.com/mukundjogi/ios-interview",
+        "date": "unknown"
+      },
+      "note": "The useful answer is a trade-off under team size and testability, not a definition."
+    }
+  ]
+}
