@@ -18,11 +18,19 @@ final class AP05OwnerPractice {
     private(set) var events: [String] = []
     var onEvent: (() -> Void)?
 
+    /* starter code with error
+
     func start() {
         // self -> onEvent -> self
         onEvent = {
             self.events.append("tick")
         }
+    }
+
+    */
+
+    func start() {
+        // TODO: install a handler that does not retain the owner.
     }
 
     func fire() {

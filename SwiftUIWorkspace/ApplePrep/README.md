@@ -17,9 +17,10 @@ networking, architecture, testing, and practical rounds.
 01-Concurrency/Solutions/01_DataRaceSolution.swift
 ```
 
-- **Practice** — the prompt, the broken or incomplete code, and a preview that
-  shows the failure. Stubs return wrong values; they do not `fatalError`, so
-  previews still render.
+- **Practice** — the prompt, the broken starter inside a
+  `/* starter code with error … */` block, and a compiling stub you replace.
+  The starter is kept as a comment so the project always builds and previews
+  stay alive.
 - **Solution** — the reference fix, the trade-offs, and the follow-up an
   interviewer is likely to ask.
 
@@ -78,8 +79,9 @@ instead of being papered over.
 
 - Every type is prefixed `AP` so it cannot collide with the 40+ existing folders.
 - No top-level executable statements. Types, functions, and `#Preview` only.
-- Practice files never crash on launch; they return wrong values so previews
-  render.
+- Practice files keep the broken starter inside a
+  `/* starter code with error */` block and expose a compiling stub, so the
+  app target and previews build with no errors.
 - `.md` files are group members, not compiled.
 - UI identity cannot be asserted directly in XCTest, so those drills expose the
   ownership decision as a function and the view is preview-verified.

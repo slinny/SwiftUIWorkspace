@@ -24,14 +24,23 @@ final class AP09CounterModel: ObservableObject {
 }
 
 enum AP09StateOwnershipPractice {
-    /// Models a view body: every render asks for a "new" model.
+    /* starter code with error
+
     static func model(for screen: String) -> AP09CounterModel {
+        AP09CounterModel()
+    }
+
+    */
+
+    static func model(for screen: String) -> AP09CounterModel {
+        // TODO: return the same instance for the same screen.
         AP09CounterModel()
     }
 }
 
 struct AP09CounterPracticeView: View {
-    // Recreated whenever SwiftUI re-initialises the view.
+    /* starter code with error
+
     @ObservedObject var model = AP09CounterModel()
     @State private var showDetail = false
 
@@ -48,6 +57,15 @@ struct AP09CounterPracticeView: View {
                 }
         }
         .padding()
+    }
+
+    */
+
+    var body: some View {
+        // TODO: own the model with @StateObject and rebuild the screen.
+        Text("TODO: fix the state ownership")
+            .foregroundStyle(.secondary)
+            .padding()
     }
 }
 

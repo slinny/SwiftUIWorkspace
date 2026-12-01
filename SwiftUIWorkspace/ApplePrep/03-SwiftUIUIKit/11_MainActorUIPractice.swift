@@ -21,9 +21,17 @@ final class AP11Label {
 }
 
 enum AP11MainActorPractice {
+    /* starter code with error
+
     static func update(_ label: AP11Label, to text: String) async {
         // Called from a background task; the write lands on the caller's thread.
         label.text = text
         label.updatedOnMainThread = Thread.isMainThread
+    }
+
+    */
+
+    static func update(_ label: AP11Label, to text: String) async {
+        // TODO: hop the mutation to the main actor.
     }
 }

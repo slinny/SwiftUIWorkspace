@@ -16,11 +16,25 @@
 import Foundation
 
 enum AP13RetryPractice {
+    /* starter code with error
+
     static func delays(attempts: Int, base: TimeInterval = 1) -> [TimeInterval] {
         Array(repeating: base, count: attempts)
     }
 
     static func shouldRetry(status: Int) -> Bool {
         true
+    }
+
+    */
+
+    static func delays(attempts: Int, base: TimeInterval = 1) -> [TimeInterval] {
+        // TODO: exponential backoff with a cap.
+        []
+    }
+
+    static func shouldRetry(status: Int) -> Bool {
+        // TODO: only retry what is safe and transient.
+        false
     }
 }

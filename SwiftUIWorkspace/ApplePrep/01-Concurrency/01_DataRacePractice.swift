@@ -20,7 +20,8 @@
 import SwiftUI
 
 enum AP01DataRacePractice {
-    /// No synchronisation. `total += 1` is a read, an add, and a write.
+    /* starter code with error
+
     final class Box {
         var total = 0
     }
@@ -34,10 +35,17 @@ enum AP01DataRacePractice {
         }
         return box.total
     }
+
+    */
+
+    static func run(threads: Int = 8, iterations: Int = 1_000) -> Int {
+        // TODO: replace the starter code with a correct implementation.
+        0
+    }
 }
 
 #Preview("01 Data race — practice") {
-    // Expect something below 8000. It is usually very obviously below.
+    // Stub returns 0 until you implement `run()`.
     Text("total: \(AP01DataRacePractice.run())")
         .monospaced()
         .padding()

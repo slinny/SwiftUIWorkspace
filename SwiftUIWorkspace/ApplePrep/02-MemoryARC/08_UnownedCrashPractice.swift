@@ -22,13 +22,18 @@ final class AP08ParentPractice {
 }
 
 final class AP08ChildPractice {
+    /* starter code with error
+
     unowned let parent: AP08ParentPractice
 
+    */
+
     init(parent: AP08ParentPractice) {
-        self.parent = parent
+        // TODO: store the parent without trapping when it is released.
     }
 
     func parentName() -> String {
-        parent.name
+        // TODO: return nil when the parent is gone (change the return type if needed).
+        ""
     }
 }

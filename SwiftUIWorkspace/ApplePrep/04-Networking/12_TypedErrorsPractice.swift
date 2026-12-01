@@ -16,7 +16,16 @@
 import Foundation
 
 enum AP12TypedErrorsPractice {
+    /* starter code with error
+
     static func error(for status: Int) -> Error {
         NSError(domain: "AP12", code: status)
+    }
+
+    */
+
+    static func error(for status: Int) -> Error {
+        // TODO: replace with a typed error the caller can switch on.
+        NSError(domain: "AP12", code: 0)
     }
 }

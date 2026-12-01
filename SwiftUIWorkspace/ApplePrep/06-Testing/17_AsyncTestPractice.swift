@@ -15,6 +15,8 @@
 import Foundation
 
 enum AP17AsyncTestPractice {
+    /* starter code with error
+
     static func observedValue() async -> Int {
         var value = 0
 
@@ -24,5 +26,12 @@ enum AP17AsyncTestPractice {
         }
 
         return value      // almost always 0
+    }
+
+    */
+
+    static func observedValue() async -> Int {
+        // TODO: await the work before returning.
+        0
     }
 }

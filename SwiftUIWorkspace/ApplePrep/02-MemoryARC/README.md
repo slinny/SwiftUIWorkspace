@@ -9,9 +9,9 @@ The four cycle shapes that actually ship.
 | `07_TimerCyclePractice` | timer → handler → owner → timer | weak handler + explicit invalidate |
 | `08_UnownedCrashPractice` | `unowned` outlives its target | `weak` + optional |
 
-Memory Graph in Xcode is the demo: run the practice preview, tap the object,
-and look for the cycle. Tests assert with a `weak` reference that must be nil
-after the scope — the only honest check.
+Memory Graph in Xcode is the demo: paste the commented starter back in, run
+it, tap the object, and look for the cycle. Tests assert with a `weak`
+reference that must be nil after the scope — the only honest check.
 
 The spoken version, including when *not* to use `weak`, is in
 `../10-Reading/03-memory-notes.md`.

@@ -13,15 +13,15 @@
 //  and make the call reentrant without switching to a concurrent queue.
 //
 //  NOTE
-//  Running this practice file's preview inside `queue.sync` will hang the
-//  app. That is the point. The solution file shows the guard.
+//  The starter code below hangs the process when called from its own queue.
+//  It is kept as a comment so the project builds and previews stay alive.
 //
 
 import Foundation
 
 enum AP02DeadlockPractice {
-    /// A read that forwards to a serial queue.
-    /// Call it from inside that same queue and the process stops here.
+    /* starter code with error
+
     static func readValue(
         on queue: DispatchQueue,
         key: DispatchSpecificKey<Int>,
@@ -32,5 +32,16 @@ enum AP02DeadlockPractice {
             result = value
         }
         return result
+    }
+
+    */
+
+    static func readValue(
+        on queue: DispatchQueue,
+        key: DispatchSpecificKey<Int>,
+        value: Int
+    ) -> Int {
+        // TODO: detect that you are already on `queue` and avoid `sync`.
+        0
     }
 }

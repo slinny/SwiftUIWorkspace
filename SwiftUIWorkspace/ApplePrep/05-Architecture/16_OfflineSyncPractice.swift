@@ -21,6 +21,8 @@ struct AP16Mutation: Equatable {
 }
 
 enum AP16OfflineSyncPractice {
+    /* starter code with error
+
     static func apply(
         _ mutations: [AP16Mutation],
         to existing: [String: Int]
@@ -30,5 +32,15 @@ enum AP16OfflineSyncPractice {
             state[mutation.id, default: 0] += mutation.value
         }
         return state
+    }
+
+    */
+
+    static func apply(
+        _ mutations: [AP16Mutation],
+        to existing: [String: Int]
+    ) -> [String: Int] {
+        // TODO: replay idempotently.
+        existing
     }
 }

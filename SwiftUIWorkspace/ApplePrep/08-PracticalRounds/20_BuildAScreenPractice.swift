@@ -21,6 +21,9 @@
 //  This file is the empty scaffold. Write in it, then compare with
 //  Solutions/20_BuildAScreenSolution.swift.
 //
+//  Unlike the other practice files, this brief has no erroneous starter code,
+//  so there is no `/* starter code with error */` block to uncomment.
+//
 
 import SwiftUI
 

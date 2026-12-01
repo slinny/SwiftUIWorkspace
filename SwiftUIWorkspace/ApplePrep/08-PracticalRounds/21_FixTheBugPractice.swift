@@ -16,8 +16,17 @@
 import Foundation
 
 enum AP21SearchPractice {
+    /* starter code with error
+
     static func filter(_ names: [String], query: String) -> [String] {
         guard !query.isEmpty else { return names }
         return names.filter { $0.hasPrefix(query) }
+    }
+
+    */
+
+    static func filter(_ names: [String], query: String) -> [String] {
+        // TODO: match anywhere in the string, case-insensitively.
+        []
     }
 }

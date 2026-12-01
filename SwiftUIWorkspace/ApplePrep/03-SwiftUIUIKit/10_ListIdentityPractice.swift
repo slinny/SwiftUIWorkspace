@@ -21,8 +21,17 @@ struct AP10Row: Identifiable, Equatable {
 }
 
 enum AP10ListIdentityPractice {
+    /* starter code with error
+
     static func rows(from names: [String]) -> [AP10Row] {
         names.map { AP10Row(id: UUID().uuidString, name: $0) }
+    }
+
+    */
+
+    static func rows(from names: [String]) -> [AP10Row] {
+        // TODO: derive a stable id from the data.
+        []
     }
 }
 

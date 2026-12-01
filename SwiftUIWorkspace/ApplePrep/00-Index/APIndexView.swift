@@ -83,7 +83,7 @@ struct AP01RaceDemoView: View {
     var body: some View {
         List {
             Section("Same work, two implementations") {
-                LabeledContent("Unsafe", value: unsafeTotal.map(String.init) ?? "—")
+                LabeledContent("Starter stub", value: unsafeTotal.map(String.init) ?? "—")
                 LabeledContent("Locked", value: safeTotal.map(String.init) ?? "—")
                 LabeledContent("Expected", value: "8000")
             }
@@ -94,7 +94,7 @@ struct AP01RaceDemoView: View {
                 }
                 .disabled(isRunning)
 
-                Text("The unsafe number is usually short. It can vary run to run; that variance is the bug.")
+                Text("The starter's unsynchronised loop is commented out, so its stub returns 0. Uncomment it in 01_DataRacePractice.swift to watch the total fall short; the locked version always reaches 8000.")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }

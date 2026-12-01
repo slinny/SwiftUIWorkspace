@@ -23,6 +23,8 @@ actor AP03AccountPractice {
         self.balance = balance
     }
 
+    /* starter code with error
+
     func withdraw(_ amount: Int) async -> Bool {
         guard balance >= amount else { return false }
 
@@ -31,5 +33,12 @@ actor AP03AccountPractice {
 
         balance -= amount
         return true
+    }
+
+    */
+
+    func withdraw(_ amount: Int) async -> Bool {
+        // TODO: keep the balance correct across the suspension point.
+        false
     }
 }

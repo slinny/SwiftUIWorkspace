@@ -25,12 +25,20 @@ final class AP07TickerPractice {
     private var token: Token?
     private(set) var ticks = 0
 
+    /* starter code with error
+
     func start() {
         let token = Token()
         token.handler = {
             self.ticks += 1
         }
         self.token = token
+    }
+
+    */
+
+    func start() {
+        // TODO: install the handler without retaining the owner.
     }
 
     func tickNow() {

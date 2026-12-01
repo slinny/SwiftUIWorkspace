@@ -20,9 +20,14 @@ protocol AP06Updating: AnyObject {
 }
 
 final class AP06ServicePractice {
+    /* starter code with error
+
     var delegate: AP06Updating?
 
+    */
+
+    // TODO: declare the delegate so it cannot retain its owner.
     func notify() {
-        delegate?.didUpdate()
+        // TODO: forward to the delegate once it exists.
     }
 }

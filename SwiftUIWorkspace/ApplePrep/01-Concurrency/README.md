@@ -10,8 +10,8 @@ Four drills, in the order they get asked.
 | `04_CancellationPractice` | Loop ignores `Task.isCancelled` | "What if the work is one long blocking call?" |
 
 Run the previews, then run `APConcurrencyTests`. The deadlock test is the one
-that matters: it hangs with the practice type and returns in microseconds with
-the solution.
+that matters: the commented starter would hang if you pasted it back in; the
+solution returns in microseconds.
 
 Spoken answers for the "explain it out loud" version are in
 `../10-Reading/02-concurrency-notes.md`.

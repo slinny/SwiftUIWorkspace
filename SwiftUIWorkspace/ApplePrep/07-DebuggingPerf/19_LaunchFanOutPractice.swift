@@ -16,7 +16,16 @@
 import Foundation
 
 enum AP19LaunchPractice {
+    /* starter code with error
+
     static func totalLatency(_ durations: [Double]) -> Double {
         durations.reduce(0, +)
+    }
+
+    */
+
+    static func totalLatency(_ durations: [Double]) -> Double {
+        // TODO: launch should cost the slowest call, not the sum.
+        0
     }
 }

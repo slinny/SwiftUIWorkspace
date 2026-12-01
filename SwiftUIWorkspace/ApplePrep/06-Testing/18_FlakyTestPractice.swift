@@ -16,6 +16,8 @@
 import Foundation
 
 enum AP18SharedCounterPractice {
+    /* starter code with error
+
     private(set) static var count = 0
 
     static func increment() -> Int {
@@ -25,5 +27,12 @@ enum AP18SharedCounterPractice {
 
     static func reset() {
         count = 0
+    }
+
+    */
+
+    static func increment() -> Int {
+        // TODO: give each caller its own state instead of a static counter.
+        0
     }
 }

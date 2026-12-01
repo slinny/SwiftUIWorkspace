@@ -28,6 +28,8 @@ final class AP15FeedViewModelPractice: ObservableObject {
     @Published private(set) var items: [String] = []
     @Published private(set) var errorText: String?
 
+    /* starter code with error
+
     private let client = AP15FeedClient()
 
     func load() async {
@@ -36,5 +38,11 @@ final class AP15FeedViewModelPractice: ObservableObject {
         } catch {
             errorText = "Something went wrong."
         }
+    }
+
+    */
+
+    func load() async {
+        // TODO: depend on an abstraction so a mock can be injected.
     }
 }

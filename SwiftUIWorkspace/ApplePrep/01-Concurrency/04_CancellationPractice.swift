@@ -16,6 +16,8 @@
 import Foundation
 
 enum AP04CancellationPractice {
+    /* starter code with error
+
     static func process(count: Int = 1_000) async -> Int {
         var done = 0
         for _ in 0..<count {
@@ -23,5 +25,12 @@ enum AP04CancellationPractice {
             done += 1
         }
         return done
+    }
+
+    */
+
+    static func process(count: Int = 1_000) async -> Int {
+        // TODO: stop early when the enclosing task is cancelled.
+        0
     }
 }
