@@ -210,6 +210,11 @@
 		49BF2848A18F2213EEC26E23 /* APMemoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F777439B2B7426BCD4D18877 /* APMemoryTests.swift */; };
 		5D132EF6EE32E7E9220BB6DF /* APNetworkingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89774D713DF406361E94FF7E /* APNetworkingTests.swift */; };
 		31B6A1DA686437C678CD9ED3 /* APUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213E7B0F6494E8F372595F7B /* APUITests.swift */; };
+		E9BA4B5EB6B5F501EC356C3F /* VerilyUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12DD4ECEE57FF04D2D5F2E68 /* VerilyUser.swift */; };
+		63A8C165453742C4E325EF5D /* VerilyMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8ABF1F83D8F0493E9EB1FD /* VerilyMessage.swift */; };
+		1EDB45025DF5A8B46471701D /* VerilyAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66364B3AB4BF25790E42585A /* VerilyAPIClient.swift */; };
+		76D155E553D68BC932572684 /* VerilyChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6867C1F4D7B5302DAE869E39 /* VerilyChatViewModel.swift */; };
+		939957F944640B3A10CBCDC9 /* VerilyChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24480593ED4CECC5A1F21659 /* VerilyChatView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -457,6 +462,11 @@
 		F777439B2B7426BCD4D18877 /* APMemoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APMemoryTests.swift; sourceTree = "<group>"; };
 		89774D713DF406361E94FF7E /* APNetworkingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APNetworkingTests.swift; sourceTree = "<group>"; };
 		213E7B0F6494E8F372595F7B /* APUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APUITests.swift; sourceTree = "<group>"; };
+		12DD4ECEE57FF04D2D5F2E68 /* VerilyUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyUser.swift; sourceTree = "<group>"; };
+		AE8ABF1F83D8F0493E9EB1FD /* VerilyMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyMessage.swift; sourceTree = "<group>"; };
+		66364B3AB4BF25790E42585A /* VerilyAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyAPIClient.swift; sourceTree = "<group>"; };
+		6867C1F4D7B5302DAE869E39 /* VerilyChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyChatViewModel.swift; sourceTree = "<group>"; };
+		24480593ED4CECC5A1F21659 /* VerilyChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyChatView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -924,6 +934,7 @@
 				93C2E9D12C345ABE0054D23C /* WebView */,
 				16778BE986D06C3D6E69AC7D /* VerilyPrep3 */,
 				D7ECC9E5AB0762996357DC6E /* VerilyPrep2 */,
+				746BF390991D8F38DDAE39F0 /* VerilyChat */,
 			);
 			path = SwiftUIWorkspace;
 			sourceTree = "<group>";
@@ -994,6 +1005,18 @@
 				F1A006110000000000000002 /* SimpleHTTPView.swift */,
 			);
 			path = SimpleHTTP;
+			sourceTree = "<group>";
+		};
+		746BF390991D8F38DDAE39F0 /* VerilyChat */ = {
+			isa = PBXGroup;
+			children = (
+				12DD4ECEE57FF04D2D5F2E68 /* VerilyUser.swift */,
+				AE8ABF1F83D8F0493E9EB1FD /* VerilyMessage.swift */,
+				66364B3AB4BF25790E42585A /* VerilyAPIClient.swift */,
+				6867C1F4D7B5302DAE869E39 /* VerilyChatViewModel.swift */,
+				24480593ED4CECC5A1F21659 /* VerilyChatView.swift */,
+			);
+			path = VerilyChat;
 			sourceTree = "<group>";
 		};
 		A080C965E9A6004D94454C31 /* 00-Index */ = {
@@ -1707,6 +1730,11 @@
 				EEF189AF770E2ECA7641F004 /* 01_DispatchQueueExercise.swift in Sources */,
 				9848D78B6643DDA9B5E38715 /* 02_BarrierAndLocksExercise.swift in Sources */,
 				E9E0D71E00836458AFC0E2C3 /* TrieSearchExercise.swift in Sources */,
+				E9BA4B5EB6B5F501EC356C3F /* VerilyUser.swift in Sources */,
+				63A8C165453742C4E325EF5D /* VerilyMessage.swift in Sources */,
+				1EDB45025DF5A8B46471701D /* VerilyAPIClient.swift in Sources */,
+				76D155E553D68BC932572684 /* VerilyChatViewModel.swift in Sources */,
+				939957F944640B3A10CBCDC9 /* VerilyChatView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
