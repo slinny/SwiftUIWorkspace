@@ -20,7 +20,8 @@ networking, architecture, testing, and practical rounds.
 - **Practice** — the prompt, the broken starter inside a
   `/* starter code with error … */` block, and a compiling stub you replace.
   The starter is kept as a comment so the project always builds and previews
-  stay alive.
+  stay alive. Drill 01 also keeps its working implementation and live demo in
+  the same file, so the index only names a view and never a drill signature.
 - **Solution** — the reference fix, the trade-offs, and the follow-up an
   interviewer is likely to ask.
 

@@ -9,6 +9,10 @@
 //  the simulator. No launch argument is wired, so existing entry points are
 //  untouched.
 //
+//  Contract: entries here may reference View types with a no-arg init, or
+//  plain strings. Never call a drill's functions from this file — keep demo
+//  logic next to the drill it demonstrates so signature changes stay local.
+//
 
 import SwiftUI
 
@@ -70,44 +74,6 @@ struct APIndexView: View {
             }
             .navigationTitle("ApplePrep")
         }
-    }
-}
-
-// MARK: - Live demo
-
-struct AP01RaceDemoView: View {
-    @State private var unsafeTotal: Int?
-    @State private var safeTotal: Int?
-    @State private var isRunning = false
-
-    var body: some View {
-        List {
-            Section("Same work, two implementations") {
-                LabeledContent("Starter stub", value: unsafeTotal.map(String.init) ?? "—")
-                LabeledContent("Locked", value: safeTotal.map(String.init) ?? "—")
-                LabeledContent("Expected", value: "8000")
-            }
-
-            Section {
-                Button(isRunning ? "Running…" : "Run both") {
-                    run()
-                }
-                .disabled(isRunning)
-
-                Text("The starter's unsynchronised loop is commented out, so its stub returns 0. Uncomment it in 01_DataRacePractice.swift to watch the total fall short; the locked version always reaches 8000.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-            }
-        }
-        .navigationTitle("Data race")
-        .task { if safeTotal == nil { run() } }
-    }
-
-    private func run() {
-        isRunning = true
-        unsafeTotal = AP01DataRacePractice.run()
-        safeTotal = AP01DataRaceSolution.run()
-        isRunning = false
     }
 }
 
