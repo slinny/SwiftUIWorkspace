@@ -42,6 +42,12 @@ enum AP02DeadlockPractice {
         value: Int
     ) -> Int {
         // TODO: detect that you are already on `queue` and avoid `sync`.
-        0
+        if DispatchQueue.getSpecific(key: key) != nil {
+            return value
+        }
+        
+        return queue.sync {
+            value
+        }
     }
 }
