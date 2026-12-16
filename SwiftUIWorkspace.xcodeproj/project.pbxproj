@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -156,6 +156,7 @@
 		93F14DE22C4178360006C692 /* NSOperationQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F14DE12C4178360006C692 /* NSOperationQueue.swift */; };
 		A148C772B4E04A709194C104 /* TelemetryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C106 /* TelemetryManager.swift */; };
 		A148C772B4E04A709194C105 /* TelemetryManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */; };
+		B053C772B4E04A709194C105 /* RobinhoodPrepTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */; };
 		A148C772B4E04A709194C110 /* TelemetryPracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C111 /* TelemetryPracticeView.swift */; };
 		B561FAB10000000000000003 /* SwiftDataToDoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B561FAB10000000000000002 /* SwiftDataToDoRepository.swift */; };
 		B561FAB10000000000000005 /* ToDoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B561FAB10000000000000004 /* ToDoRepository.swift */; };
@@ -389,6 +390,7 @@
 		93F14DE12C4178360006C692 /* NSOperationQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSOperationQueue.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C106 /* TelemetryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryManager.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryManagerTests.swift; sourceTree = "<group>"; };
+		B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RobinhoodPrepTests.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C108 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		A148C772B4E04A709194C111 /* TelemetryPracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryPracticeView.swift; sourceTree = "<group>"; };
 		B561FAB10000000000000002 /* SwiftDataToDoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataToDoRepository.swift; sourceTree = "<group>"; };
@@ -468,6 +470,27 @@
 		6867C1F4D7B5302DAE869E39 /* VerilyChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyChatViewModel.swift; sourceTree = "<group>"; };
 		24480593ED4CECC5A1F21659 /* VerilyChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerilyChatView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B052056730C9E6FE00F23644 = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				README.md,
+				"01-VisibilityTimer/README.md",
+				"02-AdvancedTimer/README.md",
+				"03-CardCarousel/README.md",
+				"04-OrderQueue/README.md",
+				"05-StockWatchlist/README.md",
+				"06-MockTechnicalScreen/README.md",
+				"07-MockProject/README.md",
+			);
+			target = 93F0C4102C2DF258009907D0 /* SwiftUIWorkspace */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B051056730C9E6FE00F23644 /* RobinhoodPrep */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (B052056730C9E6FE00F23644, ); explicitFileTypes = {}; explicitFolders = (); path = RobinhoodPrep; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9399EF912C4AC65800408D40 /* Frameworks */ = {
@@ -759,6 +782,7 @@
 				0C8CFAACC6DBF9540AAFF097 /* ApplePrepTests */,
 				9311D4AE2D0BFE1200FAF846 /* ScoreKeeperTests */,
 				A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */,
+				B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */,
 				E056EF5293AECE38510E670F /* VerilyPrepTests */,
 				9399EF962C4AC65800408D40 /* PostsAPIManagerTests.swift */,
 				9399EF9D2C4AC6B300408D40 /* MockURLSession.swift */,
@@ -894,6 +918,7 @@
 				93C2E9CB2C34587B0054D23C /* Alert */,
 				A148C772B4E04A709194C109 /* AppleOSInterviewPractice */,
 				E8DD9A2405886A8779E733FF /* ApplePrep */,
+				B051056730C9E6FE00F23644 /* RobinhoodPrep */,
 				93F14DDE2C4176F00006C692 /* AsynchorousTask */,
 				93E188852C34D7C5001E4137 /* AsyncImage */,
 				93D69B292D513C490055A97F /* BioAuth */,
@@ -1455,6 +1480,9 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				B051056730C9E6FE00F23644 /* RobinhoodPrep */,
+			);
 			name = SwiftUIWorkspace;
 			productName = SwiftUIWorkspace;
 			productReference = 93F0C4112C2DF258009907D0 /* SwiftUIWorkspace.app */;
@@ -1530,6 +1558,7 @@
 				9311D4B02D0BFE3600FAF846 /* ScoreKeeperTests.swift in Sources */,
 				9399EF9E2C4AC6B300408D40 /* MockURLSession.swift in Sources */,
 				A148C772B4E04A709194C105 /* TelemetryManagerTests.swift in Sources */,
+				B053C772B4E04A709194C105 /* RobinhoodPrepTests.swift in Sources */,
 				9399EF972C4AC65800408D40 /* PostsAPIManagerTests.swift in Sources */,
 				491514FAD549D24D62715EE6 /* TestSupport.swift in Sources */,
 				FC04F8FFB98994294B86CC4D /* HeartRateMonitorViewModelTests.swift in Sources */,
