@@ -16,7 +16,9 @@ Watch a row reach 3.0, scroll it completely away for five seconds and return. It
 <details>
 <summary>Hint for review</summary>
 
-Use stable IDs and keep elapsed time outside recycled row views. Use a monotonic clock to measure visible intervals and refresh the display every 100 ms. Derive whole tenths from total elapsed time to avoid accumulating floating-point rounding errors.
+Keep each row’s count in `tenths` and its onscreen status in `visible`. Every 100 ms, increment only the visible IDs. Divide by 10 for display. Delayed ticks can cause drift.
+
+For Part 2, wrap the text in a button, move the visibility modifier to the button, and add a `paused` set. Change the loop to `for id in visible where !paused.contains(id)`. For the bonus, increment one shared `tick` before the loop so blinking continues independently of visibility.
 
 </details>
 

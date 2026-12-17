@@ -1,29 +1,30 @@
-# Advanced timer
+# Part 2 · Tap to pause, then add the bonus
 
-[Study plan](../README.md) · 60 minutes · [Open starter](RHAdvancedTimerPractice.swift)
+[Study plan](../README.md) · [Open starter](RHAdvancedTimerPractice.swift)
 
-Rebuild the 100-row timer with manual controls and lifecycle handling.
+Continue your [Part 1](../01-VisibilityTimer/README.md) implementation or rebuild it in the starter for a timed rehearsal.
 
-## Requirements
+## Required · 15 minutes
 
-- [ ] Apply the same half-visible rule as day 1
-- [ ] Tap to pause or resume one row and blink only while running
-- [ ] Stop all clocks when inactive and preserve manual pauses on return
-- [ ] Avoid duplicate starts and drift
+- [ ] Tap anywhere in one row to freeze its number and turn the text gray. Other rows keep counting.
+- [ ] Scroll away and back. The paused row stays gray at exactly the same value.
+- [ ] Tap again to restore the normal text color and resume from that value.
+
+## Bonus · 10 minutes
+
+- [ ] Place a small blinking red dot immediately left of the number. Keep numbers aligned when dots disappear.
+- [ ] Hide the dot entirely for a manually paused row.
+- [ ] Keep the blink rhythm going offscreen even though the number stops. Returning to the screen should not restart the blink cycle.
 
 ## Check your preview
 
-Pause row 1, scroll it away and back, then resume it. Verify row 2 was unaffected. Test inactive transitions with the clock model or a simulator, since Canvas may stay active.
+Pause a row at 26.4. Scroll it and a running neighbor away for five seconds. Bring both back. The paused row should still show gray 26.4 with no dot. Its neighbor should resume counting without jumping ahead five seconds. Tap the paused row to resume it.
 
 <details>
-<summary>Optional hint and APIs</summary>
+<summary>Hint for review</summary>
 
-@Observable, @State, scenePhase, animation
-
-Treat manual pause and visibility as separate inputs. Use a monotonic clock for elapsed time.
+Ask whether all dots may blink together. If so, derive the blink phase from a shared clock that keeps advancing during scrolling. Only visible rows need drawing. A number runs when visible and unpaused. The dot follows the clock whenever unpaused.
 
 </details>
 
-## After the timer
-
-Compare with the [example solution](RHAdvancedTimerSolution.swift). Which events can arrive twice? How can you test elapsed time without sleeping?
+Open the [recruiter solution with bonus](RHRecruiterTimerSolution.swift). Its preview starts from the sample values with rows 1 and 7 paused. Use RHRecruiterTimerSolution() for 100 fresh counters at zero. Tap anywhere in a row to pause or resume. The shared blink clock switches every half second.

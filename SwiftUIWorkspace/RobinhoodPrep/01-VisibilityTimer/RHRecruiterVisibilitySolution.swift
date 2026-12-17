@@ -2,28 +2,28 @@ import SwiftUI
 
 @available(iOS 18, *)
 struct RHRecruiterVisibilitySolution: View {
-    @State private var saved: [Int: Duration] = [:]
-    @State private var started: [Int: ContinuousClock.Instant] = [:]
+    @State var tenths = Array(repeating: 0, count: 100)
+    @State var visible = Set<Int>()
 
     var body: some View {
-        List(0..<100, id: \.self) { id in
-            TimelineView(.periodic(from: .now, by: 0.1)) { _ in
-                let current = started[id]?.duration(to: .now) ?? .zero
-                let elapsed = saved[id, default: .zero] + current
-                // Keep fractional tenths across scrolls. Only truncate for display.
-                let tenths = elapsed / Duration.milliseconds(100)
-                Text(String(format: "%.1f", tenths.rounded(.down) / 10))
-                    .monospacedDigit()
-            }
-            .onScrollVisibilityChange(threshold: 0.01) { visible in
-                if visible {
-                    started[id] = started[id] ?? .now
-                } else if let start = started.removeValue(forKey: id) {
-                    saved[id, default: .zero] += start.duration(to: .now)
+        List(tenths.indices, id: \.self) { id in
+            Text(String(format: "%.1f", Double(tenths[id]) / 10))
+                .monospacedDigit()
+                .onScrollVisibilityChange(threshold: 0.01) { shown in
+                    if shown { visible.insert(id) }
+                    else { visible.remove(id) }
+                }
+        }
+        .listStyle(.insetGrouped)
+        .task {
+            while !Task.isCancelled {
+                do { try await Task.sleep(for: .milliseconds(100)) }
+                catch { return }
+                for id in visible {
+                    tenths[id] += 1
                 }
             }
         }
-        .listStyle(.insetGrouped)
     }
 }
 
