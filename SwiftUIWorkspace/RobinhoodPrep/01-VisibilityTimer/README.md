@@ -1,28 +1,23 @@
-# Visibility timer
+# Part 1 · Visible-row counter
 
-[Study plan](../README.md) · 60 minutes · [Open starter](RHVisibilityTimerPractice.swift)
+[Study plan](../README.md) · 20-minute build · [Open starter](RHVisibilityTimerPractice.swift)
 
-Build a list of 100 rows that tracks how long each row has been visible.
+Build a scrollable list of independent numbers. Use 100 rows for practice. Ask how much of a row must be visible to count. If unspecified, state your assumption before coding.
 
-## Requirements
-
-- [ ] Show independent minutes and seconds
-- [ ] Count only while at least half the row is visible
-- [ ] Preserve elapsed time when a row leaves and returns
+- [ ] Show one decimal place, including trailing zeros. Start at 0.0.
+- [ ] Advance by 0.1 every tenth of a second while visible.
+- [ ] Freeze offscreen. Resume from the saved value without adding the time away.
+- [ ] Scroll rapidly several times. No row should reset, inherit another value or speed up.
 
 ## Check your preview
 
-Wait three seconds, scroll away for five, then return. The row should resume near three seconds. Repeat with fast scrolling.
+Watch a row reach 3.0, scroll it completely away for five seconds and return. It should resume near 3.0. A newly revealed row should start near 0.0.
 
 <details>
-<summary>Optional hint and APIs</summary>
+<summary>Hint for review</summary>
 
-List, onScrollVisibilityChange, ContinuousClock, TimelineView
-
-Keep timestamps keyed by stable row IDs outside the row view.
+Use stable IDs and keep elapsed time outside recycled row views. Use a monotonic clock to measure visible intervals and refresh the display every 100 ms. Derive whole tenths from total elapsed time to avoid accumulating floating-point rounding errors.
 
 </details>
 
-## After the timer
-
-Compare with the [example solution](RHVisibilityTimerSolution.swift). How does a shared refresh clock compare with a task per row? What storage grows with the list?
+Compare with the [recruiter solution](RHRecruiterVisibilitySolution.swift), then continue to [Part 2](../02-AdvancedTimer/README.md). Both examples count a row as visible when at least 1% is onscreen.
