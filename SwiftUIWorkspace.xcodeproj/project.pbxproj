@@ -156,6 +156,7 @@
 		93F14DE22C4178360006C692 /* NSOperationQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F14DE12C4178360006C692 /* NSOperationQueue.swift */; };
 		A148C772B4E04A709194C104 /* TelemetryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C106 /* TelemetryManager.swift */; };
 		A148C772B4E04A709194C105 /* TelemetryManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */; };
+		C753C772B4E04A709194C105 /* SwiftUIListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C753C772B4E04A709194C107 /* SwiftUIListTests.swift */; };
 		B053C772B4E04A709194C105 /* RobinhoodPrepTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */; };
 		A148C772B4E04A709194C110 /* TelemetryPracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A148C772B4E04A709194C111 /* TelemetryPracticeView.swift */; };
 		B561FAB10000000000000003 /* SwiftDataToDoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B561FAB10000000000000002 /* SwiftDataToDoRepository.swift */; };
@@ -390,6 +391,7 @@
 		93F14DE12C4178360006C692 /* NSOperationQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSOperationQueue.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C106 /* TelemetryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryManager.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryManagerTests.swift; sourceTree = "<group>"; };
+		C753C772B4E04A709194C107 /* SwiftUIListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIListTests.swift; sourceTree = "<group>"; };
 		B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RobinhoodPrepTests.swift; sourceTree = "<group>"; };
 		A148C772B4E04A709194C108 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		A148C772B4E04A709194C111 /* TelemetryPracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryPracticeView.swift; sourceTree = "<group>"; };
@@ -486,9 +488,37 @@
 			);
 			target = 93F0C4102C2DF258009907D0 /* SwiftUIWorkspace */;
 		};
+		C752056730C9E6FE00F23644 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"01-Basics/README.md",
+				"02-CustomRows/README.md",
+				"03-Sections/README.md",
+				"04-Navigation/README.md",
+				"05-Selection/README.md",
+				"06-Editing/README.md",
+				"07-SearchAndFilter/README.md",
+				"08-Sorting/README.md",
+				"09-ExpandableList/README.md",
+				"10-EditableRows/README.md",
+				"11-AsyncLoading/README.md",
+				"12-Pagination/README.md",
+				"13-ScrollBehavior/README.md",
+				"14-Animations/README.md",
+				"15-IdentityAndState/README.md",
+				"16-Performance/README.md",
+				"17-Accessibility/README.md",
+				"18-ListVsLazyVStack/README.md",
+				"19-Testing/README.md",
+				"20-RealWorldExample/README.md",
+				"README.md",
+			);
+			target = 93F0C4102C2DF258009907D0 /* SwiftUIWorkspace */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		C751056730C9E6FE00F23644 /* SwiftUIList */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (C752056730C9E6FE00F23644, ); explicitFileTypes = {}; explicitFolders = (); path = SwiftUIList; sourceTree = "<group>"; };
 		B051056730C9E6FE00F23644 /* RobinhoodPrep */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (B052056730C9E6FE00F23644, ); explicitFileTypes = {}; explicitFolders = (); path = RobinhoodPrep; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
@@ -782,6 +812,7 @@
 				0C8CFAACC6DBF9540AAFF097 /* ApplePrepTests */,
 				9311D4AE2D0BFE1200FAF846 /* ScoreKeeperTests */,
 				A148C772B4E04A709194C107 /* TelemetryManagerTests.swift */,
+				C753C772B4E04A709194C107 /* SwiftUIListTests.swift */,
 				B053C772B4E04A709194C107 /* RobinhoodPrepTests.swift */,
 				E056EF5293AECE38510E670F /* VerilyPrepTests */,
 				9399EF962C4AC65800408D40 /* PostsAPIManagerTests.swift */,
@@ -918,6 +949,7 @@
 				93C2E9CB2C34587B0054D23C /* Alert */,
 				A148C772B4E04A709194C109 /* AppleOSInterviewPractice */,
 				E8DD9A2405886A8779E733FF /* ApplePrep */,
+				C751056730C9E6FE00F23644 /* SwiftUIList */,
 				B051056730C9E6FE00F23644 /* RobinhoodPrep */,
 				93F14DDE2C4176F00006C692 /* AsynchorousTask */,
 				93E188852C34D7C5001E4137 /* AsyncImage */,
@@ -1481,6 +1513,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				C751056730C9E6FE00F23644 /* SwiftUIList */,
 				B051056730C9E6FE00F23644 /* RobinhoodPrep */,
 			);
 			name = SwiftUIWorkspace;
@@ -1558,6 +1591,7 @@
 				9311D4B02D0BFE3600FAF846 /* ScoreKeeperTests.swift in Sources */,
 				9399EF9E2C4AC6B300408D40 /* MockURLSession.swift in Sources */,
 				A148C772B4E04A709194C105 /* TelemetryManagerTests.swift in Sources */,
+				C753C772B4E04A709194C105 /* SwiftUIListTests.swift in Sources */,
 				B053C772B4E04A709194C105 /* RobinhoodPrepTests.swift in Sources */,
 				9399EF972C4AC65800408D40 /* PostsAPIManagerTests.swift in Sources */,
 				491514FAD549D24D62715EE6 /* TestSupport.swift in Sources */,

@@ -26,7 +26,9 @@ struct SwiftUIWorkspaceApp: App {
     
     var body: some Scene {
         WindowGroup {
-            if ProcessInfo.processInfo.arguments.contains("--verily-prep-demo") {
+            if ProcessInfo.processInfo.arguments.contains("--list-demo") {
+                ListShowcaseView()
+            } else if ProcessInfo.processInfo.arguments.contains("--verily-prep-demo") {
                 VerilyPrepIndexView()
             } else if ProcessInfo.processInfo.arguments.contains("--telemetry-demo") {
                 TelemetryPracticeView()
