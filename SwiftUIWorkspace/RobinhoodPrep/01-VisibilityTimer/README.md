@@ -23,3 +23,9 @@ For Part 2, wrap the text in a button, move the visibility modifier to the butto
 </details>
 
 Compare with the [recruiter solution](RHRecruiterVisibilitySolution.swift), then continue to [Part 2](../02-AdvancedTimer/README.md). Both examples count a row as visible when at least 1% is onscreen.
+
+## iOS 16 and 17 alternative
+
+Open the [legacy Part 1 preview](RHRecruiterVisibilityLegacySolution.swift) in Xcode 16 or newer. A number counts while its text overlaps the visible list area. Scroll it away for five seconds and check that it resumes from the saved value.
+
+Continue with [legacy Part 2](../02-AdvancedTimer/RHRecruiterTimerLegacySolution.swift). Keep the same visibility check and shared timer, then add tap-to-pause and blinking dots.

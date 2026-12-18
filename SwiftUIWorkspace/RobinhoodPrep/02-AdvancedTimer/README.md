@@ -28,3 +28,11 @@ Ask whether all dots may blink together. If so, derive the blink phase from a sh
 </details>
 
 Open the [recruiter solution with bonus](RHRecruiterTimerSolution.swift). Its preview starts from the sample values with rows 1 and 7 paused. Use RHRecruiterTimerSolution() for 100 fresh counters at zero. Tap anywhere in a row to pause or resume. The shared blink clock switches every half second.
+
+## iOS 16 and 17 alternative
+
+The [standalone iOS 16+ solution](RHRecruiterTimerLegacySolution.swift) covers both parts and the bonus. Open its preview and tap a row to pause it. Scroll away and back, then check that the gray value stayed frozen while the red dots kept their rhythm.
+
+For Part 1, focus on the list, visible IDs and shared timer. The list and rows use global coordinates, including the visible area below the bottom safe-area inset. A row is visible when its bottom is below the top of the list and its top is above the bottom of the list. The single-value `onGeometryChange` callback works back to iOS 16 with Xcode 16 or later. Part 2 adds the paused IDs and the bonus uses the shared tick.
+
+The workspace still targets iOS 17.5. To run on iOS 16, use the standalone file in a target that supports iOS 16.
