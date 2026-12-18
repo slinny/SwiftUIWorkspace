@@ -15,8 +15,11 @@ struct RHRecruiterVisibilityBasicSolution: View {
         .listStyle(.insetGrouped)
         .task {
             while !Task.isCancelled {
-                do { try await Task.sleep(for: .milliseconds(100)) }
-                catch { return }
+                do {
+                    try await Task.sleep(for: .milliseconds(100))
+                } catch {
+                    return
+                }
 
                 for id in visible {
                     tenths[id] += 1
