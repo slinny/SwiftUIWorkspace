@@ -31,6 +31,9 @@ final class AP05OwnerPractice {
 
     func start() {
         // TODO: install a handler that does not retain the owner.
+        onEvent = { [weak self] in
+            self?.events.append("tick")
+        }
     }
 
     func fire() {

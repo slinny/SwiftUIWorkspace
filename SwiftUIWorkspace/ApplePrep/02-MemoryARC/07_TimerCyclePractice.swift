@@ -39,6 +39,10 @@ final class AP07TickerPractice {
 
     func start() {
         // TODO: install the handler without retaining the owner.
+        self.token = Token()
+        self.token?.handler = { [weak self] in
+            self?.ticks += 1
+        }
     }
 
     func tickNow() {
