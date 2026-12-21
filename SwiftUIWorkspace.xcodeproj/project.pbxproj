@@ -484,6 +484,7 @@
 				"05-StockWatchlist/README.md",
 				"06-MockTechnicalScreen/README.md",
 				"07-MockProject/README.md",
+				"RobinhoodPrep/08-ChartAndCarousel/README.md",
 				README.md,
 			);
 			target = 93F0C4102C2DF258009907D0 /* SwiftUIWorkspace */;

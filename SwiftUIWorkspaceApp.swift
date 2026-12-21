@@ -30,6 +30,8 @@ struct SwiftUIWorkspaceApp: App {
                 ListShowcaseView()
             } else if ProcessInfo.processInfo.arguments.contains("--verily-prep-demo") {
                 VerilyPrepIndexView()
+            } else if ProcessInfo.processInfo.arguments.contains("--robinhood-prep-demo") {
+                RHChartScreen()
             } else if ProcessInfo.processInfo.arguments.contains("--telemetry-demo") {
                 TelemetryPracticeView()
             } else if ProcessInfo.processInfo.arguments.contains("--todo-demo") {

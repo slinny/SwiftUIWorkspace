@@ -23,7 +23,7 @@ If you have one hour, do the dress rehearsal. These are practice targets. Confir
 
 ## Start here
 
-Open SwiftUIWorkspace.xcodeproj and select the SwiftUIWorkspace scheme with an iOS 18+ iPhone simulator. Open a day's Practice.swift file, show Canvas (Option-Command-Return) and resume the interactive preview. Each starter intentionally shows a placeholder. Work in that file, then open the matching Solution.swift preview to compare. No app edits, credentials or network required.
+Open SwiftUIWorkspace.xcodeproj and select the SwiftUIWorkspace scheme with an iOS 18+ iPhone simulator. Open a day's Practice.swift file, show Canvas (Option-Command-Return) and resume the interactive preview. Each starter intentionally shows a placeholder. Work in that file, then open the matching Solution.swift preview to compare. No app edits, credentials or network required. To run the practice app in the simulator, add the `--robinhood-prep-demo` launch argument to the scheme's Run action.
 
 ## Exercise library
 
@@ -34,6 +34,7 @@ Open SwiftUIWorkspace.xcodeproj and select the SwiftUIWorkspace scheme with an i
 - [ ] [Day 5 · Stock watchlist](05-StockWatchlist/README.md) — decoding, search and refresh
 - [ ] [Day 6 · Mock technical screen](06-MockTechnicalScreen/README.md) — timed UI build
 - [ ] [Day 7 · Mock project](07-MockProject/README.md) — timed async build
+- [ ] [Practice app · Bar chart carousel](08-ChartAndCarousel/README.md) — one 45–60 minute UI exercise
 
 ## Broader practice
 
