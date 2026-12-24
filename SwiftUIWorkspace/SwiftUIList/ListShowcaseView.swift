@@ -221,11 +221,19 @@ struct ListLessonScreen: View {
     var body: some View {
         example
             .safeAreaInset(edge: .top) {
-                Picker("Mode", selection: $solution) {
-                    Text("Practice").tag(false)
-                    Text("Solution").tag(true)
-                }.pickerStyle(.segmented).padding(.horizontal).padding(.vertical, 6).background(
-                    .bar)
+                if #available(iOS 27.0, *) {
+                    Picker("Mode", selection: $solution) {
+                        Text("Practice").tag(false)
+                        Text("Solution").tag(true)
+                    }.pickerStyle(.tabs).padding(.horizontal).padding(.vertical, 6).background(
+                        .bar)
+                } else {
+                    Picker("Mode", selection: $solution) {
+                        Text("Practice").tag(false)
+                        Text("Solution").tag(true)
+                    }.pickerStyle(.segmented).padding(.horizontal).padding(.vertical, 6).background(
+                        .bar)
+                }
             }
             .navigationTitle(lesson.title)
             .navigationBarTitleDisplayMode(.inline)
